@@ -9,7 +9,7 @@ aws-config = "1.12.0"
 aws-sdk-ecs = "1.143.0"
 aws-sdk-s3 = "1.145.0"
 aws-sdk-sqs = "1.109.0"
-aws-smithy-types-convert = "0.61.1"
+aws-smithy-types-convert = "0.62.0"
 bnaclient = { git = "https://github.com/PeopleForBikes/bna-api", rev = "b10f00b" }
 bnacore = { git = "https://github.com/PeopleForBikes/brokenspoke", rev = "148cdc1" }
 chrono = "0.4.44"
